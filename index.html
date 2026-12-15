@@ -1,124 +1,283 @@
 
+
+
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090909">
-<meta name="description" content="X7 CAN resmi kişisel sitesi.">
-<title>X7 CAN | Resmî Site</title>
+<meta name="google-site-verification" content="1PQhpIp6q9z6lLKjPeFrsnzRxweu8_6Bh11aqjAL5go" />
+<meta charset="UTF-8">	
+<title>X7 CAN | Kimdir? - Resmî Tanıtım</title>
+<meta name="description" content="X7 CAN kimdir? X7 CAN'ın resmî tanıtım sitesi. Teknoloji, yazılım, web sistemleri, API teknolojileri ve Telegram bot projeleri hakkında bilgi edinin.">
+<meta name="keywords" content="X7 CAN, X7 CAN kimdir, X7 CAN resmi sitesi, X7 CAN Türkiye">
+<link rel="canonical" href="https://efeleakefeleak-cloud.github.io/x7can-site/">
+<meta property="og:url" content="https://efeleakefeleak-cloud.github.io/x7can-site/">
+<meta property="og:site_name" content="X7 CAN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="X7 CAN | Kimdir?">
+<meta name="twitter:description" content="X7 CAN'ın resmî tanıtım sitesi.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080b14">
+<meta property="og:title" content="X7 CAN | Kimdir?">
+<meta property="og:description" content="X7 CAN'ın dijital dünyasına hoş geldiniz.">
+
 <style>
-*{box-sizing:border-box}
-body{
-margin:0;
-min-height:100vh;
-background:#080808;
-color:#fff;
-font-family:Arial,sans-serif;
-display:flex;
-align-items:center;
-justify-content:center;
-padding:25px;
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
-.container{
-width:100%;
-max-width:430px;
-text-align:center;
+
+body {
+  margin: 0;
+  background: #080b14;
+  color: white;
+  font-family: Arial, sans-serif;
 }
-.logo{
-width:125px;
-height:125px;
-border:3px solid #e50925;
-border-radius:50%;
-display:flex;
-align-items:center;
-justify-content:center;
-margin:0 auto 25px;
-font-size:42px;
-font-weight:900;
-color:#e50925;
-box-shadow:0 0 25px #e5092540;
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(8,11,20,.95);
+  border-bottom: 1px solid #202b40;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
-h1{
-font-size:42px;
-margin:10px 0;
-letter-spacing:4px;
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #42a5ff;
+  letter-spacing: 2px;
 }
-h1 span{color:#e50925}
-.subtitle{
-color:#999;
-font-size:14px;
-letter-spacing:2px;
-margin-bottom:35px;
+
+nav a {
+  color: #c5d2e5;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
 }
-.line{
-height:2px;
-width:65px;
-background:#e50925;
-margin:20px auto;
+
+nav a:hover {
+  color: #42a5ff;
 }
-.card{
-background:#151515;
-border:1px solid #292929;
-border-radius:15px;
-padding:25px 20px;
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 70px 20px;
+  background: radial-gradient(ellipse at center, #10294b 0%, #080b14 65%);
 }
-.card h2{
-font-size:19px;
-margin:0 0 10px;
+
+.badge {
+  border: 1px solid #278de8;
+  border-radius: 30px;
+  padding: 9px 17px;
+  color: #70bdff;
+  font-size: 13px;
+  letter-spacing: 2px;
 }
-.card p{
-color:#999;
-font-size:14px;
-line-height:1.6;
+
+h1 {
+  font-size: clamp(55px, 10vw, 95px);
+  margin: 25px 0 10px;
+  color: #42a5ff;
+  text-shadow: 0 0 35px #167bdf80;
+  letter-spacing: 5px;
 }
-.button{
-display:block;
-margin-top:22px;
-padding:17px;
-background:#e50925;
-color:white;
-text-decoration:none;
-font-weight:bold;
-border-radius:9px;
-letter-spacing:1px;
-transition:.2s;
+
+.hero p {
+  color: #b9c5d8;
+  font-size: 19px;
+  line-height: 1.8;
+  max-width: 600px;
 }
-.button:hover{
-background:#b00019;
+
+.button {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 14px 27px;
+  border-radius: 9px;
+  background: #1685e8;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
 }
-footer{
-margin-top:35px;
-color:#666;
-font-size:12px;
+
+.button:hover {
+  background: #42a5ff;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.section-title {
+  color: #42a5ff;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.card {
+  max-width: 760px;
+  margin: 20px auto;
+  padding: 35px 25px;
+  background: #111827;
+  border: 1px solid #26364f;
+  border-radius: 18px;
+  transition: .3s;
+}
+
+.card:hover {
+  border-color: #278de8;
+  transform: translateY(-4px);
+}
+
+.card h3 {
+  color: #70bdff;
+  font-size: 23px;
+}
+
+.card p {
+  color: #b9c5d8;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.tags {
+  max-width: 800px;
+  margin: auto;
+}
+
+.tag {
+  display: inline-block;
+  padding: 13px 19px;
+  margin: 8px;
+  border: 1px solid #278de8;
+  border-radius: 30px;
+  color: #70bdff;
+  background: #101d30;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  border-top: 1px solid #20283a;
+  color: #718096;
+  line-height: 2;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  .hero {
+    min-height: 480px;
+  }
+
+  section {
+    padding: 45px 15px;
+  }
 }
 </style>
 </head>
+
 <body>
-<main class="container">
-<div class="logo">X7</div>
 
-<h1><span>X7</span> CAN</h1>
-<div class="subtitle">RESMÎ KİŞİSEL SİTE</div>
+<header>
+  <div class="logo">X7 CAN</div>
+  <nav>
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#teknolojiler">Teknolojiler</a>
+    <a href="#projeler">Projeler</a>
+  </nav>
+</header>
 
-<div class="line"></div>
+<main>
 
-<section class="card">
-<h2>Hoş Geldiniz</h2>
-<p>X7 CAN'ın resmî kişisel sayfası.</p>
-
-<a class="button"
-href="https://www.tiktok.com/@x7can5"
-target="_blank"
-rel="noopener noreferrer">
-TT HESABIM
-</a>
+<section class="hero" id="anasayfa">
+  <div class="badge">DİJİTAL DÜNYA</div>
+  <h1>X7 CAN</h1>
+  <p>Teknoloji, yazılım ve dijital projeler dünyasına hoş geldiniz.</p>
+  <a class="button" href="#hakkimda">Keşfet</a>
 </section>
 
-<footer>
-© 2026 X7 CAN · Tüm hakları saklıdır.
-</footer>
+<section id="hakkimda">
+  <h2 class="section-title">X7 CAN kimdir?</h2>
+  <div class="card">
+    <h3>Dijital Teknoloji Meraklısı</h3>
+    <p>
+      X7 CAN; teknoloji, yazılım, API teknolojileri,
+      web sistemleri ve Telegram bot projeleriyle
+      ilgilenen bir internet kullanıcısıdır.
+      X7 adı altında çeşitli dijital projeler ve
+      yazılım çalışmaları yürütmektedir.
+    </p>
+  </div>
+</section>
+
+<section id="teknolojiler">
+  <h2 class="section-title">Teknolojiler ve İlgi Alanları</h2>
+  <div class="tags">
+    <span class="tag">API Teknolojileri</span>
+    <span class="tag">Web Sistemleri</span>
+    <span class="tag">Telegram Botları</span>
+    <span class="tag">Yazılım</span>
+    <span class="tag">Dijital Araştırma</span>
+    <span class="tag">Otomasyon</span>
+  </div>
+</section>
+
+<section id="projeler">
+  <h2 class="section-title">X7 CAN Projeleri</h2>
+
+  <div class="card">
+    <h3>X7 CAN Web Sitesi</h3>
+    <p>X7 CAN'ın dijital tanıtım sitesi ve web teknolojileri üzerine çalışmaları.</p>
+  </div>
+
+  <div class="card">
+    <h3>Telegram Bot Projeleri</h3>
+    <p>Telegram botları, komut sistemleri ve kullanıcı etkileşimine yönelik yazılım çalışmaları.</p>
+  </div>
+
+  <div class="card">
+    <h3>API ve Otomasyon</h3>
+    <p>API bağlantıları, otomasyon sistemleri ve dijital araçlar üzerine geliştirme çalışmaları.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">X7 CAN</h2>
+  <div class="card">
+    <p>Dijital dünyada üretmeye, öğrenmeye ve yeni projeler geliştirmeye devam.</p>
+  </div>
+</section>
+
 </main>
+
+<footer>
+  © 2026 X7 CAN - Tüm hakları saklıdır.
+  <br>
+  Resmî Tanıtım Sayfası
+</footer>
+
 </body>
 </html>
 
