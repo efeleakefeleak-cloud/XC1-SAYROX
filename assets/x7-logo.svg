@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100">
+<rect width="300" height="100" rx="18" fill="#080b14"/>
+<path d="M18 18H282V82H18Z" fill="none" stroke="#42a5ff" stroke-width="3"/>
+<text x="150" y="66" text-anchor="middle" font-family="Arial" font-size="53" font-weight="bold" fill="#42a5ff">X7 CAN</text>
+</svg>
