@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07090f">
+<title>X7 CAN | Güvenlik Merkezi</title>
+<style>
+:root{--bg:#07090f;--panel:#101522;--panel2:#0b101b;--line:#202b40;--text:#edf3ff;--muted:#8996ad;--blue:#238bff;--red:#ff354d;--green:#32d69a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#17294a 0,transparent 48%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,Segoe UI,Arial,sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:26px 20px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0 24px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:13px}.logo{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:900;letter-spacing:-1px;background:linear-gradient(135deg,#102e59,#111827 55%,#541724);border:1px solid #31517b;box-shadow:0 0 28px #147cff35}.brand h1{font-size:20px;margin:0;letter-spacing:1.8px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:2px}
+.pill{border:1px solid #254c43;background:#0d211d;color:#75e6bd;padding:8px 12px;border-radius:30px;font-size:12px}.dot{display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;margin-right:7px;box-shadow:0 0 10px var(--green)}
+.hero{padding:42px 0 28px}.eyebrow{color:#6fb5ff;font-size:11px;letter-spacing:3px;font-weight:800}.hero h2{font-size:clamp(30px,5vw,52px);line-height:1.05;margin:12px 0}.hero h2 span{background:linear-gradient(90deg,#fff,#73baff 55%,#ff5969);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:650px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:15px}.card{background:linear-gradient(145deg,#121a29,#0c111b);border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:0 12px 35px #0003}.stat{grid-column:span 3}.wide{grid-column:span 8}.side{grid-column:span 4}.full{grid-column:1/-1}.label{font-size:12px;color:var(--muted)}.value{font-size:28px;font-weight:800;margin:7px 0 2px}.sub{font-size:11px;color:#7f8da5}.blue{color:#71baff}.red{color:#ff7180}.green{color:#68e3b4}
+.cardhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.card h3{font-size:14px;margin:0;letter-spacing:.4px}.tag{font-size:10px;color:#91a2bd;border:1px solid #29364b;padding:4px 8px;border-radius:20px}
+.checkrow{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid #1d2939}.checkrow:last-child{border:0}.checkname{display:flex;align-items:center;gap:10px}.ico{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#142642;color:#7ebcff}.status{font-size:11px;color:var(--green)}
+.progress{height:7px;background:#202a3b;border-radius:9px;overflow:hidden;margin:12px 0}.progress i{display:block;height:100%;width:82%;background:linear-gradient(90deg,var(--blue),#66c4ff);border-radius:9px}
+.log{font:12px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;color:#aab8ce;white-space:pre-wrap}.log b{color:#6ce1b2;font-weight:600}.log .info{color:#79baff}.log .warn{color:#ffbd68}
+.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:1px solid #315783;background:#102745;color:#dceeff;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer}.btn:hover{background:#17385f}.btn.secondary{background:#151b27;border-color:#303b4d;color:#c1ccdc}
+footer{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;color:#69778e;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.stat{grid-column:span 6}.wide,.side{grid-column:1/-1}.wrap{padding:16px 14px 40px}.hero{padding:34px 0 24px}}
+@media(max-width:390px){.stat{grid-column:1/-1}.pill{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><div class="logo">X7</div><div><h1>X7 CAN</h1><small>SECURITY CENTER</small></div></div>
+ <div class="pill"><span class="dot"></span>DEMO SİSTEMİ AKTİF</div>
+</header>
+<section class="hero">
+ <div class="eyebrow">X7 CAN • DİJİTAL GÜVENLİK MERKEZİ</div>
+ <h2>Sistemini takip et.<br><span>Kontrol sende.</span></h2>
+ <p>Kendi projelerin ve servislerin için sade bir güvenlik kontrol paneli. Durum kartları ve günlük kayıtları örnek verilerle gösterilir.</p>
+</section>
+<section class="grid">
+ <article class="card stat"><div class="label">SİSTEM DURUMU</div><div class="value green">GÜVENLİ</div><div class="sub">Örnek gösterge</div></article>
+ <article class="card stat"><div class="label">AKTİF SERVİSLER</div><div class="value blue">04</div><div class="sub">Demo servis sayısı</div></article>
+ <article class="card stat"><div class="label">SON KONTROL</div><div class="value">05:30</div><div class="sub">Yerel örnek saat</div></article>
+ <article class="card stat"><div class="label">UYARI</div><div class="value green">00</div><div class="sub">Örnek uyarı sayısı</div></article>
+ <article class="card wide">
+  <div class="cardhead"><h3>🛡️ GÜVENLİK KONTROLLERİ</h3><span class="tag">YEREL DEMO</span></div>
+  <div class="checkrow"><div class="checkname"><span class="ico">🔐</span><div><b>HTTPS yapılandırması</b><div class="sub">Site bağlantı güvenliği</div></div></div><span class="status">● ÖRNEK: AKTİF</span></div>
+  <div class="checkrow"><div class="checkname"><span class="ico">🧩</span><div><b>Yazılım güncelliği</b><div class="sub">Bakım kontrol hatırlatıcısı</div></div></div><span class="status">● TAKİPTE</span></div>
+  <div class="checkrow"><div class="checkname"><span class="ico">🗝️</span><div><b>Gizli anahtarlar</b><div class="sub">Anahtarları herkese açık depolama</div></div></div><span class="status">● HATIRLATMA</span></div>
+  <div class="checkrow"><div class="checkname"><span class="ico">💾</span><div><b>Yedekleme planı</b><div class="sub">Düzenli yedek kontrolü</div></div></div><span class="status">● TAKİPTE</span></div>
+ </article>
+ <article class="card side">
+  <div class="cardhead"><h3>📊 SİSTEM ÖZETİ</h3><span class="tag">ÖRNEK</span></div>
+  <div class="label">Kontrol listesi tamamlanma</div><div class="value blue">82%</div><div class="progress"><i></i></div>
+  <div class="sub">Bu oran gerçek cihaz ölçümü değildir.</div>
+  <div style="height:18px"></div><div class="actions"><button class="btn" onclick="showNotice()">Kontrolü yenile</button><button class="btn secondary" onclick="showLogs()">Kayıtları göster</button></div>
+ </article>
+ <article class="card full" id="logs">
+  <div class="cardhead"><h3>⌁ CANLI OLAY KAYITLARI</h3><span class="tag">ÖRNEK KAYITLAR</span></div>
+  <div class="log"><b>[05:30:01] OK</b>  X7 CAN paneli başlatıldı.
+<span class="info">[05:30:02] INFO</span> Demo görünümü yüklendi.
+<b>[05:30:03] OK</b>  Kontrol listesi hazır.
+<span class="warn">[05:30:04] NOTE</span> Gerçek tarama yapılmadı; veriler örnektir.</div>
+ </article>
+</section>
+<footer><span>© 2026 X7 CAN • Kişisel proje arayüzü</span><span>Bu sayfa demo arayüzüdür; gerçek güvenlik taraması yapmaz.</span></footer>
+</div>
+<script>
+function showNotice(){alert("Demo panel: Bu ekranda gerçek tarama yapılmıyor. Kendi sitene bağlamak için güvenli, salt-okunur kontroller eklenebilir.");}
+function showLogs(){document.getElementById("logs").scrollIntoView({behavior:"smooth",block:"center"});}
+</script>
+</body></html>
