@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://efeleakefeleak-cloud.github.io/x7can-site/sitemap.xml
+Sitemap: https://efeleakefeleak-cloud.github.io/XC1-SAYROX/sitemap.xml
